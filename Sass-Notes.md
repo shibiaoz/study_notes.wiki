@@ -19,6 +19,56 @@ less mixin
 声明语法
 .name-for-mixin($p1,$p2){}
 使用语法body{.name-for-mixin(p1,p2)}
+***
+
+5. 扩展/继承
+sass可通过@extend来实现代码组合声明
+```
+//sass style
+//-----------------------------------
+.message {
+  border: 1px solid #ccc;
+  padding: 10px;
+  color: #333;
+}
+
+.success {
+  @extend .message;
+  border-color: green;
+}
+
+.error {
+  @extend .message;
+  border-color: red;
+}
+
+.warning {
+  @extend .message;
+  border-color: yellow;
+}
+```
+output=>
+```
+//css style
+//-----------------------------------
+.message, .success, .error, .warning {
+  border: 1px solid #cccccc;
+  padding: 10px;
+  color: #333;
+}
+
+.success {
+  border-color: green;
+}
+
+.error {
+  border-color: red;
+}
+
+.warning {
+  border-color: yellow;
+}
+```
 
 Refrence
 - [Sass guide](http://www.w3cplus.com/sassguide/)
