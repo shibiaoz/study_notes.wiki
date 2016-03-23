@@ -2,9 +2,15 @@
 
 1. 变量
 变量规则与less类似，less 用@来声明，sass 用$来声明
+***
+
 2. 嵌套
 嵌套规则与less一致
+***
+
 3. 导入@import ‘文件名’ 与less 一样 
+***
+
 4. mixin 
 sass mixin 
 声明语法@mixin name-for-mixin ($p1,$p2){}
